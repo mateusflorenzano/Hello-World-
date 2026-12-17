@@ -1,2 +1,7 @@
-# **Hello, World**!
-*Primeiro repositório criado por mim no GitHub*.  
+# **Hello, World!**
+ *Meu primeiro projeto no GitHub.* 
+---
+
+<img width="329" height="90" alt="Captura de tela 2026-12-17 152125" src="https://github.com/user-attachments/assets/3dc1740e-8514-44ab-9503-c4348da92376" />
+
+
